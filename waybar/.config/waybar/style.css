@@ -1,0 +1,63 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "SF Pro Text", "Noto Sans CJK JP", "Symbols Nerd Font", "JetBrainsMono Nerd Font Propo", "Apple Color Emoji", "Font Awesome 6 Free", sans-serif;
+    font-size: 13px;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: transparent;
+    color: #ffffff;
+}
+
+#mpris,
+#clock,
+#cpu,
+#memory,
+#network,
+#pulseaudio {
+    padding: 4px 16px;
+    margin: 0px 5px;
+    border-radius: 999px;
+    font-weight: 500;
+    font-feature-settings: "tnum";
+    background-color: rgba(26, 27, 28, 0.55);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+#clock {
+    min-width: 68px;
+}
+
+#mpris:hover,
+#clock:hover,
+#cpu:hover,
+#memory:hover,
+#network:hover,
+#pulseaudio:hover {
+    background-color: rgba(44, 46, 51, 0.75);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+tooltip,
+tooltip decoration {
+    background-color: transparent;
+    background-image: none;
+    border: none;
+    box-shadow: none;
+}
+
+tooltip label {
+    background-color: rgba(20, 20, 22, 0.75);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 14px;
+    padding: 6px 14px;
+    margin: 4px;
+    font-family: "SF Pro Text", "Noto Sans CJK JP", "Symbols Nerd Font", "JetBrainsMono Nerd Font Propo", "Apple Color Emoji", "Font Awesome 6 Free", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    color: #ffffff;
+}

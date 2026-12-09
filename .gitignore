@@ -1,0 +1,10 @@
+# Editors / OS
+*~
+*.swp
+.DS_Store
+
+# Never commit secrets
+.env
+*.key
+*.pem
+secrets*

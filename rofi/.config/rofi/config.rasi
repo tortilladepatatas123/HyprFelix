@@ -1,0 +1,85 @@
+configuration {
+    show-icons:          true;
+    drun-display-format: "{name}";
+}
+
+/* Discard the default light theme */
+@theme "/dev/null"
+
+* {
+    font:             "SF Pro Text 11";
+    text-color:       White;
+    background-color: transparent;
+}
+
+window {
+    width:            500px;
+    height:           445px;
+    padding:          20px;
+    background-color: transparent;
+    background-image: url("~/.config/rofi/squircle.svg", both);
+    border:           0;
+    border-radius:    0;
+}
+
+mainbox {
+    spacing:  10px;
+    children: [ "inputbar", "listview" ];
+}
+
+inputbar {
+    padding:          8px 16px;
+    spacing:          10px;
+    background-color: White/5%;
+    border-radius:    1000px;
+    children:         [ "textbox-search-icon", "entry" ];
+}
+
+textbox-search-icon {
+    expand:         false;
+    str:            " ";
+    font:           "JetBrainsMono Nerd Font 11";
+    text-color:     White/40%;
+    vertical-align: 0.5;
+    padding:        0px 2px 0px 0px;
+}
+
+entry {
+    vertical-align:    0.5;
+    cursor:            text;
+    placeholder:       "Search applications...";
+    placeholder-color: White/40%;
+}
+
+listview {
+    lines:        8;
+    spacing:      5px;
+    padding:      2px 0px 0px;
+    fixed-height: true;
+    scrollbar:    false;
+}
+
+element {
+    children:      [ "element-icon", "element-text" ];
+    padding:       8px;
+    spacing:       5px;
+    border-radius: 1000px;
+    cursor:        pointer;
+}
+
+element selected {
+    background-color: White/15%;
+}
+
+element-icon {
+    size:   24px;
+    margin: 0px 10px 0px 0px;
+    cursor: inherit;
+}
+
+element-text {
+    vertical-align: 0.5;
+    text-color:     inherit;
+    highlight:      inherit;
+    cursor:         inherit;
+}
