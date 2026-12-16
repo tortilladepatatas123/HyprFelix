@@ -11,20 +11,28 @@
     "margin-right": 15,
     "margin-bottom": 0,
 
-    "modules-left": ["mpris"],
+    "modules-left": ["custom/media"],
     "modules-center": ["clock"],
     "modules-right": ["cpu", "memory", "network", "pulseaudio"],
 
-    "mpris": {
-        "format": "  {dynamic}",
-        "format-paused": "  {dynamic}",
-        "dynamic-len": 40,
-        "tooltip-format": "{player}: {artist} — {title}",
-        "on-click": "playerctl play-pause",
-        "on-scroll-up": "playerctl next",
-        "on-scroll-down": "playerctl previous",
-        "smooth-scrolling-threshold": 1.0
-    },
+// "mpris": {
+//    "format": "  {artist}  •  {title}",
+//    "format-paused": "  {artist}  •  {title}",
+//    "max-length": 35,
+//    "tooltip-format": "Playing {artist}  •  {title} from {player}",
+//    "on-click": "playerctl play-pause",
+//    "on-scroll-up": "playerctl next",
+//    "on-scroll-down": "playerctl previous"
+// },
+
+"custom/media": {
+    "format": "{}",
+    "return-type": "json",
+    "exec": "~/.config/waybar/scripts/scroll_media.py",
+    "on-click": "playerctl play-pause",
+    "on-scroll-up": "playerctl next",
+    "on-scroll-down": "playerctl previous"
+},
 
     "clock": {
         "interval": 1,
@@ -36,7 +44,7 @@
     "cpu": {
         "interval": 10,
         "format": "  {usage} %",
-        "tooltip": false
+        "tooltip":  false
     },
 
     "memory": {

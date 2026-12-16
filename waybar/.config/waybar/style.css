@@ -1,7 +1,7 @@
 * {
     border: none;
     border-radius: 0;
-    font-family: "SF Pro Text", "Noto Sans CJK JP", "Symbols Nerd Font", "JetBrainsMono Nerd Font Propo", "Apple Color Emoji", "Font Awesome 6 Free", sans-serif;
+    font-family: "SF Pro Text", "Noto Sans CJK JP", "Symbols Nerd Font", "JetBrainsMono Nerd Font Propo", "Apple Color Emoji", "Font Awesome 6 Free";
     font-size: 13px;
     min-height: 0;
 }
@@ -11,7 +11,8 @@ window#waybar {
     color: #ffffff;
 }
 
-#mpris,
+/* #mpris, */
+#custom-media,
 #clock,
 #cpu,
 #memory,
@@ -32,7 +33,8 @@ window#waybar {
     min-width: 68px;
 }
 
-#mpris:hover,
+/* #mpris:hover, */
+#custom-media:hover,
 #clock:hover,
 #cpu:hover,
 #memory:hover,
@@ -56,7 +58,7 @@ tooltip label {
     border-radius: 14px;
     padding: 6px 14px;
     margin: 4px;
-    font-family: "SF Pro Text", "Noto Sans CJK JP", "Symbols Nerd Font", "JetBrainsMono Nerd Font Propo", "Apple Color Emoji", "Font Awesome 6 Free", sans-serif;
+    font-family: "SF Pro Text", "Noto Sans CJK JP", "Symbols Nerd Font", "JetBrainsMono Nerd Font Propo", "Apple Color Emoji", "Font Awesome 6 Free";
     font-size: 13px;
     font-weight: 500;
     color: #ffffff;
